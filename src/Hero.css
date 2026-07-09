@@ -4,33 +4,26 @@
     background-position:center;
     height:700px;
 }
-
 .main{
     padding:150px;
     text-align: center;
 }
-
 .heading{
     color:white;
     font-weight: bold;
 }
-
 .edit{
     color:#00bfff;
 }
-
 .line{
     width:800px;
     border: 1px solid rgba(90, 89, 89, 0.906);
     margin: 30px auto;
 }
-
-
 .main-para{
     font-size:12px;
     color:white;
 }
-
 .button-1{
     color:white;
     background-color: transparent;
@@ -40,7 +33,6 @@
     border-color: white;
     padding:11px;
 }
-
 .button-2{
     border-width: 0px;
 }

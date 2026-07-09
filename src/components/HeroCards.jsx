@@ -8,7 +8,7 @@ function HeroCards() {
       <div className="row">
         <div className="col-md-4 col-lg-4">
           <div className="image-card">
-            <img src={featured1} className="card-img-top"/>
+            <img src={featured1} className="card-img-top" />
           </div>
         </div>
         <div className="col-md-4 col-lg-4">
@@ -28,7 +28,7 @@ function HeroCards() {
         </div>
         <div className="col-md-4 col-lg-4">
           <div className="image-card border-0">
-            <img src={featured2} className="card-img-top"/>
+            <img src={featured2} className="card-img-top" />
           </div>
         </div>
       </div>

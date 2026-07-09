@@ -1,12 +1,12 @@
 import "../Navbar.css";
 import logo from "../assets/logo.png";
-import {FaUser} from "react-icons/fa";
+import { FaUser } from "react-icons/fa";
 
 function Navbar() {
     return (
         <nav className="navbar container">
             <div>
-                <img src={logo} className="logo"/>
+                <img src={logo} className="logo" />
             </div>
             <ul className="nav-links">
                 <li><a href="#" className="nav-link">HOME</a></li>
@@ -16,7 +16,7 @@ function Navbar() {
             </ul>
             <div>
                 <button className="login">
-                    <FaUser/>
+                    <FaUser />
                     Sign In / Up
                 </button>
             </div>

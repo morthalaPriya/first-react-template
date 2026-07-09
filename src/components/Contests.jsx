@@ -21,7 +21,6 @@ function Contests() {
                                 <h6 className="left-h">96 Participants</h6>
                                 <p className="left-p">Number Of Artists</p>
                             </div>
-
                             <div className="right">
                                 <h6 className="left-h">410 Pictures</h6>
                                 <p className="left-p">Submitted Pics</p>
@@ -44,13 +43,11 @@ function Contests() {
                     </div>
                     <div className="col-4 col-md-4">
                         <img src={image3} class="image" />
-
                         <div className="content">
                             <div className="left">
                                 <h6 className="left-h">88 Participants</h6>
                                 <p className="left-p">Number Of Artists</p>
                             </div>
-
                             <div className="right">
                                 <h6 className="left-h">320 Pictures</h6>
                                 <p className="left-p">Submitted Pics</p>

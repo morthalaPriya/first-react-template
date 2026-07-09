@@ -2,22 +2,18 @@
     margin-top: 80px;
     background-color: white;
 }
-
 .second-heading{
     color:#00bfff;
     font-size:14px;
     font-weight:600;
 }
-
 .check{
     margin-bottom: 15px;
 }
-
 .blue-text{
     color:#00bfff;
     font-weight: bold;
 }
-
 .discover-btn{
     background-color:#00bfff;
     color:white;
@@ -28,14 +24,12 @@
     height:50px;
     margin-right:5px;
 }
-
 .card-container{
     background-color:white;
     border-radius: 15px;
     border-color: gray;
     border-style: solid;
     padding:6px;
-    
 }
 .icon-image{
     background-color: rgb(241, 235, 235);
@@ -45,7 +39,6 @@
     border-radius:10px;
     margin-right:10px;
 }
-
 .available{
     font-size: 12px;
 }
@@ -54,7 +47,6 @@
     font-weight: bold;
     margin-right: 10px;
 }
-
 .nature-image{
     width:240px;
     height:150px;
@@ -71,4 +63,4 @@
     align-items: center;
     border-radius: 10px;
     padding:5px 5px;
- }
+}
