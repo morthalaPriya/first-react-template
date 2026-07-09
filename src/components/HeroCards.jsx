@@ -4,10 +4,10 @@ import featured2 from "../assets/featured-02.jpg";
 
 function HeroCards() {
   return (
-    <div className="container mb-5">
-      <div className="row image-cards">
+    <div className="container image-cards ">
+      <div className="row">
         <div className="col-md-4 col-lg-4">
-          <div className="card border-0">
+          <div className="image-card">
             <img src={featured1} className="card-img-top"/>
           </div>
         </div>
@@ -27,7 +27,7 @@ function HeroCards() {
           </div>
         </div>
         <div className="col-md-4 col-lg-4">
-          <div className="card border-0">
+          <div className="image-card border-0">
             <img src={featured2} className="card-img-top"/>
           </div>
         </div>

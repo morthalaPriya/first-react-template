@@ -4,7 +4,7 @@ import {FaUser} from "react-icons/fa";
 
 function Navbar() {
     return (
-        <nav className="navbar">
+        <nav className="navbar container">
             <div>
                 <img src={logo} className="logo"/>
             </div>

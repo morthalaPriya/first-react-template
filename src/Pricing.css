@@ -1,0 +1,60 @@
+.pricing{
+    padding:80px 0;
+    background-color:#ffffff;
+}
+.para{
+    color:#00bfff;
+    font-weight: bold;
+}
+
+.main-heading{
+    color: black;
+    font-weight: bold;
+}
+
+.card{
+    background-color: #ffffff;
+    border:1px solid #e5e5e5;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.pricing-images{
+    width:200px;
+    height:110px;
+}
+
+.pricing-heading{
+    margin: 10px;
+    font-weight: bold;
+}
+
+.plan-line{
+    border-top:1px solid #ddd;
+    margin:20px 0;
+}
+
+.pricing-p{
+    color: gray;
+    font-size: 15px;
+}
+
+.price{
+    color:#00bfff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.button{
+    color:#00bfff;
+    border-color: #00bfff;
+    background-color: white;
+    font-weight: bold;
+    font-size: 15px;
+    align-items: center;
+    border-radius: 10px;
+    padding: 8px;
+
+}

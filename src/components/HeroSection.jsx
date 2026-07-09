@@ -2,7 +2,7 @@ import "../Hero.css";
 
 function HeroSection(){
   return(
-    <div className="bg-image">
+    <div className="bg-image mt-2">
         <div className="main">
             <h2 className="heading">Enter a world of <span className="edit">Photos</span> & Amazing<br/><span
                     className="edit">Awards</span>
